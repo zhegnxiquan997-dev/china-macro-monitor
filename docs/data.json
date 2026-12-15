@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T01:53:07+08:00",
+  "generated_at": "2026-12-16T05:59:51+08:00",
   "history_start_year": 2000,
   "indicators": [
     {
@@ -273,20 +273,20 @@
   "latest": {
     "catering": {
       "indicator_id": "catering",
-      "period": "2026-10",
-      "value": 2.2,
+      "period": "2026-11",
+      "value": 2.0,
       "unit": "%",
       "kind": "ytd_yoy",
       "frequency": "monthly",
-      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html",
-      "source_title": "2026年1—10月份社会消费品零售总额增长1.0%-国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+      "source_title": "2026年1—11月份社会消费品零售总额增长1.0%-国家统计局",
       "source_indicator": null,
-      "official_release_date": "2026-11-16",
+      "official_release_date": "2026-12-15",
       "release_date_status": "官方公报页面标注",
-      "retrieved_at": "2026-11-16T18:03:53+08:00",
+      "retrieved_at": "2026-12-16T05:59:51+08:00",
       "method": "official_release_scraper",
       "version": 1,
-      "first_observed_at": "2026-11-16T18:03:53+08:00"
+      "first_observed_at": "2026-12-16T05:59:51+08:00"
     },
     "guangzhou_catering": {
       "indicator_id": "guangzhou_catering",
@@ -494,20 +494,20 @@
     },
     "real_estate_sales": {
       "indicator_id": "real_estate_sales",
-      "period": "2026-10",
-      "value": -13.7,
+      "period": "2026-11",
+      "value": -14.6,
       "unit": "%",
       "kind": "ytd_yoy",
       "frequency": "monthly",
-      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965840.html",
-      "source_title": "2026年1—10月份全国房地产市场基本情况-国家统计局",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html",
+      "source_title": "2026年1—11月份全国房地产市场基本情况-国家统计局",
       "source_indicator": null,
-      "official_release_date": "2026-11-16",
+      "official_release_date": "2026-12-15",
       "release_date_status": "官方公报页面标注",
-      "retrieved_at": "2026-11-16T18:03:53+08:00",
+      "retrieved_at": "2026-12-16T05:59:51+08:00",
       "method": "official_release_scraper",
       "version": 1,
-      "first_observed_at": "2026-11-16T18:03:53+08:00"
+      "first_observed_at": "2026-12-16T05:59:51+08:00"
     },
     "retail": {
       "indicator_id": "retail",
@@ -680,6 +680,23 @@
       "method": "official_release_scraper",
       "version": 1,
       "first_observed_at": "2026-11-16T18:03:53+08:00"
+    },
+    {
+      "indicator_id": "catering",
+      "period": "2026-11",
+      "value": 2.0,
+      "unit": "%",
+      "kind": "ytd_yoy",
+      "frequency": "monthly",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+      "source_title": "2026年1—11月份社会消费品零售总额增长1.0%-国家统计局",
+      "source_indicator": null,
+      "official_release_date": "2026-12-15",
+      "release_date_status": "官方公报页面标注",
+      "retrieved_at": "2026-12-16T05:59:51+08:00",
+      "method": "official_release_scraper",
+      "version": 1,
+      "first_observed_at": "2026-12-16T05:59:51+08:00"
     },
     {
       "indicator_id": "guangzhou_catering",
@@ -14705,6 +14722,23 @@
       "method": "official_release_scraper",
       "version": 1,
       "first_observed_at": "2026-11-16T18:03:53+08:00"
+    },
+    {
+      "indicator_id": "real_estate_sales",
+      "period": "2026-11",
+      "value": -14.6,
+      "unit": "%",
+      "kind": "ytd_yoy",
+      "frequency": "monthly",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html",
+      "source_title": "2026年1—11月份全国房地产市场基本情况-国家统计局",
+      "source_indicator": null,
+      "official_release_date": "2026-12-15",
+      "release_date_status": "官方公报页面标注",
+      "retrieved_at": "2026-12-16T05:59:51+08:00",
+      "method": "official_release_scraper",
+      "version": 1,
+      "first_observed_at": "2026-12-16T05:59:51+08:00"
     },
     {
       "indicator_id": "retail",
@@ -37395,9 +37429,9 @@
     },
     "catering": {
       "first_period": "2026-08",
-      "last_period": "2026-10",
-      "unique_periods": 3,
-      "versions": 3,
+      "last_period": "2026-11",
+      "unique_periods": 4,
+      "versions": 4,
       "status": "official_release_fetched",
       "last_error": null
     },
@@ -37435,9 +37469,9 @@
     },
     "real_estate_sales": {
       "first_period": "2026-08",
-      "last_period": "2026-10",
-      "unique_periods": 3,
-      "versions": 3,
+      "last_period": "2026-11",
+      "unique_periods": 4,
+      "versions": 4,
       "status": "official_release_fetched",
       "last_error": null
     },
@@ -37544,45 +37578,45 @@
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 28,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "retail_ytd": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 31,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "retail_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 28,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "retail_ytd_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 31,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "services": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00",
-      "fetched_observations": 2
+      "checked_at": "2026-12-16T05:59:51+08:00",
+      "fetched_observations": 1
     },
     "catering": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00",
-      "fetched_observations": 2
+      "checked_at": "2026-12-16T05:59:51+08:00",
+      "fetched_observations": 3
     },
     "income": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00",
+      "checked_at": "2026-12-16T05:59:51+08:00",
       "fetched_observations": 1
     },
     "private_investment": {
@@ -37590,55 +37624,55 @@
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 31,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "real_estate_investment": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 31,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "real_estate_investment_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 31,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "real_estate_sales": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00",
-      "fetched_observations": 2
+      "checked_at": "2026-12-16T05:59:51+08:00",
+      "fetched_observations": 3
     },
     "guangzhou_new_home": {
       "status": "official_release_import_pending",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "guangzhou_second_home": {
       "status": "official_release_import_pending",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "industrial_profit": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00",
-      "fetched_observations": 3
+      "checked_at": "2026-12-16T05:59:51+08:00",
+      "fetched_observations": 1
     },
     "unemployment": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 34,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "guangzhou_retail": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00",
+      "checked_at": "2026-12-16T05:59:51+08:00",
       "fetched_observations": 16
     },
     "retail_annual_value": {
@@ -37646,51 +37680,51 @@
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "income_annual_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "income_annual_nominal": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "industrial_profit_annual_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "private_investment_annual_nominal": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-15T01:53:07+08:00"
+      "checked_at": "2026-12-16T05:59:51+08:00"
     },
     "guangzhou_catering": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00",
+      "checked_at": "2026-12-16T05:59:51+08:00",
       "fetched_observations": 6
     },
     "guangzhou_private_investment": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-15T01:53:07+08:00",
+      "checked_at": "2026-12-16T05:59:51+08:00",
       "fetched_observations": 1
     }
   },
-  "data_count": 2160,
-  "archive_versions": 2160,
+  "data_count": 2162,
+  "archive_versions": 2162,
   "full_backfill_this_run": false,
   "description": "发布日和统计期分开。历史官方发布日未知时留空，不用抓取日冒充。"
 }

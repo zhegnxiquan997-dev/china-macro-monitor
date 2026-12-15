@@ -51,6 +51,23 @@
     "first_observed_at": "2026-11-16T18:03:53+08:00"
   },
   {
+    "indicator_id": "catering",
+    "period": "2026-11",
+    "value": 2.0,
+    "unit": "%",
+    "kind": "ytd_yoy",
+    "frequency": "monthly",
+    "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+    "source_title": "2026年1—11月份社会消费品零售总额增长1.0%-国家统计局",
+    "source_indicator": null,
+    "official_release_date": "2026-12-15",
+    "release_date_status": "官方公报页面标注",
+    "retrieved_at": "2026-12-16T05:59:51+08:00",
+    "method": "official_release_scraper",
+    "version": 1,
+    "first_observed_at": "2026-12-16T05:59:51+08:00"
+  },
+  {
     "indicator_id": "guangzhou_catering",
     "period": "2026-03",
     "value": 6.1,
@@ -14074,6 +14091,23 @@
     "method": "official_release_scraper",
     "version": 1,
     "first_observed_at": "2026-11-16T18:03:53+08:00"
+  },
+  {
+    "indicator_id": "real_estate_sales",
+    "period": "2026-11",
+    "value": -14.6,
+    "unit": "%",
+    "kind": "ytd_yoy",
+    "frequency": "monthly",
+    "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html",
+    "source_title": "2026年1—11月份全国房地产市场基本情况-国家统计局",
+    "source_indicator": null,
+    "official_release_date": "2026-12-15",
+    "release_date_status": "官方公报页面标注",
+    "retrieved_at": "2026-12-16T05:59:51+08:00",
+    "method": "official_release_scraper",
+    "version": 1,
+    "first_observed_at": "2026-12-16T05:59:51+08:00"
   },
   {
     "indicator_id": "retail",
