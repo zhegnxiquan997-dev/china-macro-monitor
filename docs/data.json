@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T16:45:44+08:00",
+  "generated_at": "2026-12-18T16:39:35+08:00",
   "history_start_year": 2000,
   "indicators": [
     {
@@ -410,7 +410,7 @@
     "industrial_profit_annual_value": {
       "indicator_id": "industrial_profit_annual_value",
       "period": "2025",
-      "value": 73982.0,
+      "value": 73289.56,
       "unit": "亿元",
       "frequency": "annual",
       "kind": "annual_amount",
@@ -419,15 +419,15 @@
       "source_indicator": "1a164a4246d64c4f897bd1d29a05fb4c:19c5ad18fbf543758fb9d0f72721d3a4",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-10-14T22:13:46+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
-      "version": 1,
-      "first_observed_at": "2026-10-14T22:13:46+08:00"
+      "version": 2,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     "private_investment": {
       "indicator_id": "private_investment",
-      "period": "2026-10",
-      "value": -11.4,
+      "period": "2026-11",
+      "value": -12.1,
       "unit": "%",
       "frequency": "monthly",
       "kind": "ytd_yoy",
@@ -436,10 +436,10 @@
       "source_indicator": "5129067b149d4ddfbec1ffc478d35bfb:287f55a9520d43a9b3e045860a49fedd",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-11-18T18:32:15+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
       "version": 1,
-      "first_observed_at": "2026-11-18T18:32:15+08:00"
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     "private_investment_annual_nominal": {
       "indicator_id": "private_investment_annual_nominal",
@@ -460,8 +460,8 @@
     },
     "real_estate_investment": {
       "indicator_id": "real_estate_investment",
-      "period": "2026-10",
-      "value": -21.6,
+      "period": "2026-11",
+      "value": -22.1,
       "unit": "%",
       "frequency": "monthly",
       "kind": "ytd_yoy",
@@ -470,15 +470,15 @@
       "source_indicator": "9206137ccf03460daa74b7799e0f3c31:205e08cba8c2409980db58c98da91b6f",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-11-18T18:32:15+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
       "version": 1,
-      "first_observed_at": "2026-11-18T18:32:15+08:00"
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     "real_estate_investment_value": {
       "indicator_id": "real_estate_investment_value",
-      "period": "2026-10",
-      "value": 57215.36,
+      "period": "2026-11",
+      "value": 60760.57,
       "unit": "亿元",
       "frequency": "monthly",
       "kind": "ytd_amount",
@@ -487,10 +487,10 @@
       "source_indicator": "9206137ccf03460daa74b7799e0f3c31:bfb626c0dfa04afab67937c452ca9f50",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-11-18T18:32:15+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
       "version": 1,
-      "first_observed_at": "2026-11-18T18:32:15+08:00"
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     "real_estate_sales": {
       "indicator_id": "real_estate_sales",
@@ -511,8 +511,8 @@
     },
     "retail": {
       "indicator_id": "retail",
-      "period": "2026-10",
-      "value": 0.4,
+      "period": "2026-11",
+      "value": 0.5,
       "unit": "%",
       "frequency": "monthly",
       "kind": "yoy",
@@ -521,10 +521,10 @@
       "source_indicator": "d0cb882c7f27443ab6b3ef9421901961:aaac57d54d2e465d91bc9f3ea1a8618e",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-11-18T18:32:15+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
       "version": 1,
-      "first_observed_at": "2026-11-18T18:32:15+08:00"
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     "retail_annual_value": {
       "indicator_id": "retail_annual_value",
@@ -545,8 +545,8 @@
     },
     "retail_value": {
       "indicator_id": "retail_value",
-      "period": "2026-10",
-      "value": 46462.5,
+      "period": "2026-11",
+      "value": 44096.2,
       "unit": "亿元",
       "frequency": "monthly",
       "kind": "monthly_amount",
@@ -555,14 +555,14 @@
       "source_indicator": "d0cb882c7f27443ab6b3ef9421901961:1142a3a03e9045959e606a21822641ac",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-11-18T18:32:15+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
       "version": 1,
-      "first_observed_at": "2026-11-18T18:32:15+08:00"
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     "retail_ytd": {
       "indicator_id": "retail_ytd",
-      "period": "2026-10",
+      "period": "2026-11",
       "value": 1.0,
       "unit": "%",
       "frequency": "monthly",
@@ -572,15 +572,15 @@
       "source_indicator": "d0cb882c7f27443ab6b3ef9421901961:e3ca151b53d347b78d1e179e5ebf1d33",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-11-18T18:32:15+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
       "version": 1,
-      "first_observed_at": "2026-11-18T18:32:15+08:00"
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     "retail_ytd_value": {
       "indicator_id": "retail_ytd_value",
-      "period": "2026-10",
-      "value": 416463.8,
+      "period": "2026-11",
+      "value": 460560.1,
       "unit": "亿元",
       "frequency": "monthly",
       "kind": "ytd_amount",
@@ -589,10 +589,10 @@
       "source_indicator": "d0cb882c7f27443ab6b3ef9421901961:260a1794443b43dd93a59928b12f38af",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-11-18T18:32:15+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
       "version": 1,
-      "first_observed_at": "2026-11-18T18:32:15+08:00"
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     "services": {
       "indicator_id": "services",
@@ -613,7 +613,7 @@
     },
     "unemployment": {
       "indicator_id": "unemployment",
-      "period": "2026-10",
+      "period": "2026-11",
       "value": 5.1,
       "unit": "%",
       "frequency": "monthly",
@@ -623,10 +623,10 @@
       "source_indicator": "ee3b7046b390415b9b7745e3d16f6052:3888eac6062945a79c8a27e5f13d4953",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-11-18T18:32:15+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
       "version": 1,
-      "first_observed_at": "2026-11-18T18:32:15+08:00"
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     }
   },
   "history": [
@@ -1653,7 +1653,7 @@
     {
       "indicator_id": "industrial_profit_annual_value",
       "period": "2025",
-      "value": 73982.0,
+      "value": 73289.56,
       "unit": "亿元",
       "frequency": "annual",
       "kind": "annual_amount",
@@ -1662,10 +1662,10 @@
       "source_indicator": "1a164a4246d64c4f897bd1d29a05fb4c:19c5ad18fbf543758fb9d0f72721d3a4",
       "official_release_date": null,
       "release_date_status": "未由发布库接口提供",
-      "retrieved_at": "2026-10-14T22:13:46+08:00",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
       "method": "nbs_new_release_api",
-      "version": 1,
-      "first_observed_at": "2026-10-14T22:13:46+08:00"
+      "version": 2,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     {
       "indicator_id": "private_investment",
@@ -4420,6 +4420,23 @@
       "method": "nbs_new_release_api",
       "version": 1,
       "first_observed_at": "2026-11-18T18:32:15+08:00"
+    },
+    {
+      "indicator_id": "private_investment",
+      "period": "2026-11",
+      "value": -12.1,
+      "unit": "%",
+      "frequency": "monthly",
+      "kind": "ytd_yoy",
+      "source_url": "https://data.stats.gov.cn/",
+      "source_title": "国家统计局·国家数据发布库",
+      "source_indicator": "5129067b149d4ddfbec1ffc478d35bfb:287f55a9520d43a9b3e045860a49fedd",
+      "official_release_date": null,
+      "release_date_status": "未由发布库接口提供",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
+      "method": "nbs_new_release_api",
+      "version": 1,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     {
       "indicator_id": "private_investment_annual_nominal",
@@ -9658,6 +9675,23 @@
       "first_observed_at": "2026-11-18T18:32:15+08:00"
     },
     {
+      "indicator_id": "real_estate_investment",
+      "period": "2026-11",
+      "value": -22.1,
+      "unit": "%",
+      "frequency": "monthly",
+      "kind": "ytd_yoy",
+      "source_url": "https://data.stats.gov.cn/",
+      "source_title": "国家统计局·国家数据发布库",
+      "source_indicator": "9206137ccf03460daa74b7799e0f3c31:205e08cba8c2409980db58c98da91b6f",
+      "official_release_date": null,
+      "release_date_status": "未由发布库接口提供",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
+      "method": "nbs_new_release_api",
+      "version": 1,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
+    },
+    {
       "indicator_id": "real_estate_investment_value",
       "period": "2000-02",
       "value": 246.04,
@@ -14671,6 +14705,23 @@
       "method": "nbs_new_release_api",
       "version": 1,
       "first_observed_at": "2026-11-18T18:32:15+08:00"
+    },
+    {
+      "indicator_id": "real_estate_investment_value",
+      "period": "2026-11",
+      "value": 60760.57,
+      "unit": "亿元",
+      "frequency": "monthly",
+      "kind": "ytd_amount",
+      "source_url": "https://data.stats.gov.cn/",
+      "source_title": "国家统计局·国家数据发布库",
+      "source_indicator": "9206137ccf03460daa74b7799e0f3c31:bfb626c0dfa04afab67937c452ca9f50",
+      "official_release_date": null,
+      "release_date_status": "未由发布库接口提供",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
+      "method": "nbs_new_release_api",
+      "version": 1,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     {
       "indicator_id": "real_estate_sales",
@@ -19703,6 +19754,23 @@
       "method": "nbs_new_release_api",
       "version": 1,
       "first_observed_at": "2026-11-18T18:32:15+08:00"
+    },
+    {
+      "indicator_id": "retail",
+      "period": "2026-11",
+      "value": 0.5,
+      "unit": "%",
+      "frequency": "monthly",
+      "kind": "yoy",
+      "source_url": "https://data.stats.gov.cn/",
+      "source_title": "国家统计局·国家数据发布库",
+      "source_indicator": "d0cb882c7f27443ab6b3ef9421901961:aaac57d54d2e465d91bc9f3ea1a8618e",
+      "official_release_date": null,
+      "release_date_status": "未由发布库接口提供",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
+      "method": "nbs_new_release_api",
+      "version": 1,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     {
       "indicator_id": "retail_annual_value",
@@ -25111,6 +25179,23 @@
       "first_observed_at": "2026-11-18T18:32:15+08:00"
     },
     {
+      "indicator_id": "retail_value",
+      "period": "2026-11",
+      "value": 44096.2,
+      "unit": "亿元",
+      "frequency": "monthly",
+      "kind": "monthly_amount",
+      "source_url": "https://data.stats.gov.cn/",
+      "source_title": "国家统计局·国家数据发布库",
+      "source_indicator": "d0cb882c7f27443ab6b3ef9421901961:1142a3a03e9045959e606a21822641ac",
+      "official_release_date": null,
+      "release_date_status": "未由发布库接口提供",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
+      "method": "nbs_new_release_api",
+      "version": 1,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
+    },
+    {
       "indicator_id": "retail_ytd",
       "period": "2000-01",
       "value": 11.3,
@@ -30328,6 +30413,23 @@
       "method": "nbs_new_release_api",
       "version": 1,
       "first_observed_at": "2026-11-18T18:32:15+08:00"
+    },
+    {
+      "indicator_id": "retail_ytd",
+      "period": "2026-11",
+      "value": 1.0,
+      "unit": "%",
+      "frequency": "monthly",
+      "kind": "ytd_yoy",
+      "source_url": "https://data.stats.gov.cn/",
+      "source_title": "国家统计局·国家数据发布库",
+      "source_indicator": "d0cb882c7f27443ab6b3ef9421901961:e3ca151b53d347b78d1e179e5ebf1d33",
+      "official_release_date": null,
+      "release_date_status": "未由发布库接口提供",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
+      "method": "nbs_new_release_api",
+      "version": 1,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     },
     {
       "indicator_id": "retail_ytd_value",
@@ -35549,6 +35651,23 @@
       "first_observed_at": "2026-11-18T18:32:15+08:00"
     },
     {
+      "indicator_id": "retail_ytd_value",
+      "period": "2026-11",
+      "value": 460560.1,
+      "unit": "亿元",
+      "frequency": "monthly",
+      "kind": "ytd_amount",
+      "source_url": "https://data.stats.gov.cn/",
+      "source_title": "国家统计局·国家数据发布库",
+      "source_indicator": "d0cb882c7f27443ab6b3ef9421901961:260a1794443b43dd93a59928b12f38af",
+      "official_release_date": null,
+      "release_date_status": "未由发布库接口提供",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
+      "method": "nbs_new_release_api",
+      "version": 1,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
+    },
+    {
       "indicator_id": "services",
       "period": "2026-08",
       "value": 4.9,
@@ -37383,39 +37502,93 @@
       "method": "nbs_new_release_api",
       "version": 1,
       "first_observed_at": "2026-11-18T18:32:15+08:00"
+    },
+    {
+      "indicator_id": "unemployment",
+      "period": "2026-11",
+      "value": 5.1,
+      "unit": "%",
+      "frequency": "monthly",
+      "kind": "rate",
+      "source_url": "https://data.stats.gov.cn/",
+      "source_title": "国家统计局·国家数据发布库",
+      "source_indicator": "ee3b7046b390415b9b7745e3d16f6052:3888eac6062945a79c8a27e5f13d4953",
+      "official_release_date": null,
+      "release_date_status": "未由发布库接口提供",
+      "retrieved_at": "2026-12-18T16:39:35+08:00",
+      "method": "nbs_new_release_api",
+      "version": 1,
+      "first_observed_at": "2026-12-18T16:39:35+08:00"
     }
   ],
-  "revisions": {},
+  "revisions": {
+    "industrial_profit_annual_value|2025": [
+      {
+        "indicator_id": "industrial_profit_annual_value",
+        "period": "2025",
+        "value": 73982.0,
+        "unit": "亿元",
+        "frequency": "annual",
+        "kind": "annual_amount",
+        "source_url": "https://data.stats.gov.cn/",
+        "source_title": "国家统计局·国家数据发布库",
+        "source_indicator": "1a164a4246d64c4f897bd1d29a05fb4c:19c5ad18fbf543758fb9d0f72721d3a4",
+        "official_release_date": null,
+        "release_date_status": "未由发布库接口提供",
+        "retrieved_at": "2026-10-14T22:13:46+08:00",
+        "method": "nbs_new_release_api",
+        "version": 1,
+        "first_observed_at": "2026-10-14T22:13:46+08:00"
+      },
+      {
+        "indicator_id": "industrial_profit_annual_value",
+        "period": "2025",
+        "value": 73289.56,
+        "unit": "亿元",
+        "frequency": "annual",
+        "kind": "annual_amount",
+        "source_url": "https://data.stats.gov.cn/",
+        "source_title": "国家统计局·国家数据发布库",
+        "source_indicator": "1a164a4246d64c4f897bd1d29a05fb4c:19c5ad18fbf543758fb9d0f72721d3a4",
+        "official_release_date": null,
+        "release_date_status": "未由发布库接口提供",
+        "retrieved_at": "2026-12-18T16:39:35+08:00",
+        "method": "nbs_new_release_api",
+        "version": 2,
+        "first_observed_at": "2026-12-18T16:39:35+08:00"
+      }
+    ]
+  },
   "coverage": {
     "retail": {
       "first_period": "2000-01",
-      "last_period": "2026-10",
-      "unique_periods": 292,
-      "versions": 292,
+      "last_period": "2026-11",
+      "unique_periods": 293,
+      "versions": 293,
       "status": "ok",
       "last_error": null
     },
     "retail_ytd": {
       "first_period": "2000-01",
-      "last_period": "2026-10",
-      "unique_periods": 307,
-      "versions": 307,
+      "last_period": "2026-11",
+      "unique_periods": 308,
+      "versions": 308,
       "status": "ok",
       "last_error": null
     },
     "retail_value": {
       "first_period": "2000-01",
-      "last_period": "2026-10",
-      "unique_periods": 292,
-      "versions": 292,
+      "last_period": "2026-11",
+      "unique_periods": 293,
+      "versions": 293,
       "status": "ok",
       "last_error": null
     },
     "retail_ytd_value": {
       "first_period": "2000-01",
-      "last_period": "2026-10",
-      "unique_periods": 307,
-      "versions": 307,
+      "last_period": "2026-11",
+      "unique_periods": 308,
+      "versions": 308,
       "status": "ok",
       "last_error": null
     },
@@ -37445,25 +37618,25 @@
     },
     "private_investment": {
       "first_period": "2012-03",
-      "last_period": "2026-10",
-      "unique_periods": 162,
-      "versions": 162,
+      "last_period": "2026-11",
+      "unique_periods": 163,
+      "versions": 163,
       "status": "ok",
       "last_error": null
     },
     "real_estate_investment": {
       "first_period": "2000-02",
-      "last_period": "2026-10",
-      "unique_periods": 295,
-      "versions": 295,
+      "last_period": "2026-11",
+      "unique_periods": 296,
+      "versions": 296,
       "status": "ok",
       "last_error": null
     },
     "real_estate_investment_value": {
       "first_period": "2000-02",
-      "last_period": "2026-10",
-      "unique_periods": 295,
-      "versions": 295,
+      "last_period": "2026-11",
+      "unique_periods": 296,
+      "versions": 296,
       "status": "ok",
       "last_error": null
     },
@@ -37501,9 +37674,9 @@
     },
     "unemployment": {
       "first_period": "2018-01",
-      "last_period": "2026-10",
-      "unique_periods": 106,
-      "versions": 106,
+      "last_period": "2026-11",
+      "unique_periods": 107,
+      "versions": 107,
       "status": "ok",
       "last_error": null
     },
@@ -37543,7 +37716,7 @@
       "first_period": "2023",
       "last_period": "2025",
       "unique_periods": 3,
-      "versions": 3,
+      "versions": 4,
       "status": "ok",
       "last_error": null
     },
@@ -37577,102 +37750,102 @@
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
-      "fetched_observations": 28,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "fetched_observations": 29,
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "retail_ytd": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
-      "fetched_observations": 31,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "fetched_observations": 32,
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "retail_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
-      "fetched_observations": 28,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "fetched_observations": 29,
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "retail_ytd_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
-      "fetched_observations": 31,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "fetched_observations": 32,
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "services": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00",
+      "checked_at": "2026-12-18T16:39:35+08:00",
       "fetched_observations": 1
     },
     "catering": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00",
+      "checked_at": "2026-12-18T16:39:35+08:00",
       "fetched_observations": 3
     },
     "income": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00",
+      "checked_at": "2026-12-18T16:39:35+08:00",
       "fetched_observations": 1
     },
     "private_investment": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
-      "fetched_observations": 31,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "fetched_observations": 32,
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "real_estate_investment": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
-      "fetched_observations": 31,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "fetched_observations": 32,
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "real_estate_investment_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
-      "fetched_observations": 31,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "fetched_observations": 32,
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "real_estate_sales": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00",
+      "checked_at": "2026-12-18T16:39:35+08:00",
       "fetched_observations": 3
     },
     "guangzhou_new_home": {
       "status": "official_release_import_pending",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "guangzhou_second_home": {
       "status": "official_release_import_pending",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "industrial_profit": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00",
+      "checked_at": "2026-12-18T16:39:35+08:00",
       "fetched_observations": 1
     },
     "unemployment": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
-      "fetched_observations": 34,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "fetched_observations": 35,
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "guangzhou_retail": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00",
+      "checked_at": "2026-12-18T16:39:35+08:00",
       "fetched_observations": 16
     },
     "retail_annual_value": {
@@ -37680,51 +37853,51 @@
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "income_annual_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "income_annual_nominal": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "industrial_profit_annual_value": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "private_investment_annual_nominal": {
       "status": "ok",
       "last_error": null,
       "checked_years": 3,
       "fetched_observations": 2,
-      "checked_at": "2026-12-17T16:45:44+08:00"
+      "checked_at": "2026-12-18T16:39:35+08:00"
     },
     "guangzhou_catering": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00",
+      "checked_at": "2026-12-18T16:39:35+08:00",
       "fetched_observations": 6
     },
     "guangzhou_private_investment": {
       "status": "official_release_fetched",
       "last_error": null,
-      "checked_at": "2026-12-17T16:45:44+08:00",
+      "checked_at": "2026-12-18T16:39:35+08:00",
       "fetched_observations": 1
     }
   },
-  "data_count": 2162,
-  "archive_versions": 2162,
+  "data_count": 2170,
+  "archive_versions": 2171,
   "full_backfill_this_run": false,
   "description": "发布日和统计期分开。历史官方发布日未知时留空，不用抓取日冒充。"
 }
